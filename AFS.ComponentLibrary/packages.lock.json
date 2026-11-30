@@ -15,9 +15,9 @@
       },
       "Meziantou.Analyzer": {
         "type": "Direct",
-        "requested": "[3.0.341, )",
-        "resolved": "3.0.341",
-        "contentHash": "zpogT6IwYBgNRa9+oETzs7aTU6Te3M/Osdkk/HN1TlJTDjz9dZwoUgh/yWqovT3jTofQGGLB1JqEK8I4uA6+yA=="
+        "requested": "[3.0.343, )",
+        "resolved": "3.0.343",
+        "contentHash": "dhLA2PLB5baQSVLk80XFl30rB07Mznl2q9qa7N3a/xfcxj44E6KtmlqW5iZFJ2sjLd/2JxzYy+LXFmuOuoumzA=="
       },
       "Microsoft.Extensions.Localization": {
         "type": "Direct",
@@ -36,9 +36,9 @@
       },
       "Radzen.Blazor": {
         "type": "Direct",
-        "requested": "[13.2.1, )",
-        "resolved": "13.2.1",
-        "contentHash": "5IgssaxZoMbZgnYCu71mr4NnybWg+OD51bFWWP4PODxQK9AfuIIG1w89bSW9+mDuEBavIMxsspjVkNInI/7tOA==",
+        "requested": "[13.4.1, )",
+        "resolved": "13.4.1",
+        "contentHash": "BF00bRFrdF7qSXw2QK7r3R6Kd0lJ+jCmBfAE70/uThpmNZ581ErIcfo5ESVpCOjiEtWz+73b+n0j9tRPUHj4UQ==",
         "dependencies": {
           "Microsoft.AspNetCore.Components": "11.0.0",
           "Microsoft.AspNetCore.Components.Web": "11.0.0",
